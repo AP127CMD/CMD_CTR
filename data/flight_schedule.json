@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T06:25:38Z",
+  "fetched_at": "2026-12-01T06:34:51Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -337590,14 +337590,14 @@
         "type": "DA40CS",
         "tail": "HS-TVB",
         "actualType": "DA40CS",
-        "tkoff": "11:40",
-        "ldgTime": "12:25",
-        "airborne": "00:45",
+        "tkoff": "645",
+        "ldgTime": "928",
+        "airborne": "19:00",
         "ldg": 4,
         "to": 4,
         "inst": 2,
-        "blockOff": "11:30",
-        "blockOn": "12:30",
+        "blockOff": "633",
+        "blockOn": "933",
         "routeFrom": "VTPH-VTBU",
         "routeTo": "VTPH",
         "actualLeg": null,
@@ -337933,19 +337933,19 @@
         "condition": "SPIC",
         "type": "DA40TDI",
         "tail": "HS-TPT",
-        "actualType": "DA40TDI",
-        "tkoff": "07:15",
-        "ldgTime": "08:19",
-        "airborne": "01:04",
-        "ldg": 1,
-        "to": 1,
-        "inst": 0,
-        "blockOff": "07:08",
-        "blockOn": "08:23",
-        "routeFrom": "VTPH",
-        "routeTo": "VTPH",
+        "actualType": null,
+        "tkoff": null,
+        "ldgTime": null,
+        "airborne": null,
+        "ldg": null,
+        "to": null,
+        "inst": null,
+        "blockOff": null,
+        "blockOn": null,
+        "routeFrom": null,
+        "routeTo": null,
         "actualLeg": null,
-        "flightType": "SPIC",
+        "flightType": null,
         "remark": null,
         "cancelReason": null,
         "cancelRemarks": null
@@ -338815,12 +338815,12 @@
         "date": "2026-12-01",
         "rowIdx": "BK-AP-127-WATC-4PNX0",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "14:20",
@@ -338836,19 +338836,19 @@
         "condition": "A.UPRT",
         "type": "C172",
         "tail": "HS-TPH",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
+        "actualType": "C172",
+        "tkoff": "12:45",
+        "ldgTime": "13:30",
+        "airborne": "00:45",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "12:35",
+        "blockOn": "13:35",
+        "routeFrom": "VTPH",
+        "routeTo": "VTPH",
         "actualLeg": null,
-        "flightType": null,
+        "flightType": "Dual",
         "remark": null,
         "cancelReason": null,
         "cancelRemarks": null
@@ -352607,6 +352607,39 @@
       "reason": "Other",
       "note": "พาพ่อไปทำธุระที่บ้านเกิด",
       "role": "Student"
+    },
+    {
+      "id": "Leave Record|key|01/12/2026 13:29:52",
+      "name": "EKKAPHOP R.",
+      "batch": "N/A",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "duration": "Full Day",
+      "reason": "Personal Leave",
+      "note": "",
+      "role": "Instructor"
+    },
+    {
+      "id": "Leave Record|key|01/12/2026 13:30:22",
+      "name": "KITTICHAI C.",
+      "batch": "N/A",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "duration": "Full Day",
+      "reason": "Training",
+      "note": "",
+      "role": "Instructor"
+    },
+    {
+      "id": "Leave Record|key|01/12/2026 13:30:48",
+      "name": "WUTTHICHAI L.",
+      "batch": "N/A",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "duration": "Full Day",
+      "reason": "Training",
+      "note": "",
+      "role": "Instructor"
     }
   ],
   "instructors": [
@@ -352619,8 +352652,8 @@
     {
       "isPartTime": false,
       "name": "EKKAPHOP R.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -352649,8 +352682,8 @@
     {
       "isPartTime": false,
       "name": "PHAHOLYUTH P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -352661,8 +352694,8 @@
     {
       "isPartTime": false,
       "name": "SOWAN C.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -352673,8 +352706,8 @@
     {
       "isPartTime": false,
       "name": "WISANU T.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -352697,8 +352730,8 @@
     {
       "isPartTime": false,
       "name": "JIRAT R.",
-      "category": "Airplane",
-      "type": "Simulator Instructor"
+      "type": "Simulator Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -352715,8 +352748,8 @@
     {
       "isPartTime": false,
       "name": "SORRAWUT P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -352733,8 +352766,8 @@
     {
       "isPartTime": true,
       "name": "PREECHA K.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -352775,14 +352808,14 @@
     {
       "isPartTime": false,
       "name": "NANTAWAT D.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "THANAPAT PIMVERN",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -352793,14 +352826,14 @@
     {
       "isPartTime": true,
       "name": "WATTANAPHON INTARASIRITORN",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "CHATRA P.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": true,
@@ -352811,8 +352844,8 @@
     {
       "isPartTime": true,
       "name": "THANIT PATIYASEVI",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
