@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T00:26:18Z",
+  "fetched_at": "2026-12-03T00:36:47Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -341915,7 +341915,7 @@
         "date": "2026-12-03",
         "rowIdx": "BK-AP-127-PICH-1BVG4",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Canceled",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
@@ -341950,8 +341950,8 @@
         "actualLeg": null,
         "flightType": null,
         "remark": null,
-        "cancelReason": null,
-        "cancelRemarks": null
+        "cancelReason": "Aircraft Trouble",
+        "cancelRemarks": "left magneto"
       },
       {
         "id": "BK-AP-127-WATC-ML7YG",
@@ -357309,8 +357309,8 @@
     {
       "isPartTime": false,
       "name": "PHAHOLYUTH P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -357327,8 +357327,8 @@
     {
       "isPartTime": false,
       "name": "THAWATANAN P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -357345,8 +357345,8 @@
     {
       "isPartTime": false,
       "name": "ATHINAT H.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
@@ -357363,14 +357363,14 @@
     {
       "isPartTime": false,
       "name": "KAMONVICH O.",
-      "type": "Flight Instructor",
-      "category": "Helicopter"
+      "category": "Helicopter",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "PORNSAK P.",
-      "type": "Flight Instructor",
-      "category": "Helicopter"
+      "category": "Helicopter",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -357399,8 +357399,8 @@
     {
       "isPartTime": true,
       "name": "APIRATKUNPAK K.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -357411,8 +357411,8 @@
     {
       "isPartTime": true,
       "name": "TANAKRIT V.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -367028,6 +367028,19 @@
       "lesson": "CMDIF (SIM) 92",
       "acType": "DA42 (SIM)",
       "acReg": "HS-TCP (SIM)"
+    },
+    {
+      "id": "Flight Cancels Record|key|BK-AP-127-PICH-1BVG4|03/12/2026 07:26:35",
+      "bookingId": "BK-AP-127-PICH-1BVG4",
+      "date": "2026-12-03",
+      "reason": "Aircraft Trouble",
+      "remarks": "left magneto",
+      "instructor": "PORNTEP B.",
+      "student": "PICHAKORN J.",
+      "batch": "AP-127",
+      "lesson": "CSPXI 89",
+      "acType": "DA40CS",
+      "acReg": "HS-TVB"
     }
   ],
   "flightLegRecords": [],
