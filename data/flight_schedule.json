@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T07:04:53Z",
+  "fetched_at": "2026-12-09T07:45:20Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -348060,12 +348060,12 @@
         "date": "2026-12-09",
         "rowIdx": "BK-AP-129-RAVE-HC613",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "07:00",
@@ -348081,34 +348081,78 @@
         "condition": "SPIC / XC",
         "type": "DA40TDI",
         "tail": "HS-TPO",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
+        "actualType": "DA40TDI",
+        "tkoff": "12:40",
+        "ldgTime": "13:40",
+        "airborne": "04:20",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "07:00",
+        "blockOn": "13:45",
+        "routeFrom": "VTSB",
+        "routeTo": "VTSE",
+        "actualLeg": "3",
+        "flightType": "SPIC",
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "legs": [
+          {
+            "leg": "1",
+            "routeFrom": "VTPH",
+            "routeTo": "VTSB",
+            "blockOff": "07:00",
+            "tkoff": "07:10",
+            "ldgTime": "09:35",
+            "blockOn": "09:40",
+            "to": 3,
+            "ldg": 3,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          },
+          {
+            "leg": "2",
+            "routeFrom": "VTSB",
+            "routeTo": "VTSE",
+            "blockOff": "11:20",
+            "tkoff": "11:30",
+            "ldgTime": "12:25",
+            "blockOn": "12:30",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          },
+          {
+            "leg": "3",
+            "routeFrom": "VTSB",
+            "routeTo": "VTSE",
+            "blockOff": "12:35",
+            "tkoff": "12:40",
+            "ldgTime": "13:40",
+            "blockOn": "13:45",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          }
+        ]
       },
       {
         "id": "BK-AP-129-TUPP-3NKIQ",
         "date": "2026-12-09",
         "rowIdx": "BK-AP-129-TUPP-3NKIQ",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "08:30",
@@ -348124,22 +348168,66 @@
         "condition": "SPIC / XC",
         "type": "DA40TDI",
         "tail": "HS-TPW",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
+        "actualType": "DA40TDI",
+        "tkoff": "12:55",
+        "ldgTime": "14:10",
+        "airborne": "04:15",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "08:15",
+        "blockOn": "14:15",
+        "routeFrom": "VTSE",
+        "routeTo": "VTPH",
+        "actualLeg": "3",
+        "flightType": "SPIC",
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "legs": [
+          {
+            "leg": "1",
+            "routeFrom": "VTPH",
+            "routeTo": "VTSB",
+            "blockOff": "08:15",
+            "tkoff": "08:25",
+            "ldgTime": "10:25",
+            "blockOn": "10:30",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPW",
+            "remark": null
+          },
+          {
+            "leg": "2",
+            "routeFrom": "VTSB",
+            "routeTo": "VTSE",
+            "blockOff": "11:25",
+            "tkoff": "11:35",
+            "ldgTime": "12:35",
+            "blockOn": "12:40",
+            "to": 2,
+            "ldg": 2,
+            "inst": null,
+            "tail": "HS-TPW",
+            "remark": null
+          },
+          {
+            "leg": "3",
+            "routeFrom": "VTSE",
+            "routeTo": "VTPH",
+            "blockOff": "12:45",
+            "tkoff": "12:55",
+            "ldgTime": "14:10",
+            "blockOn": "14:15",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPW",
+            "remark": null
+          }
+        ]
       },
       {
         "id": "BK-AP-131-NAPA-R6NBS",
@@ -348404,12 +348492,12 @@
         "date": "2026-12-09",
         "rowIdx": "BK-AP-130-SIVA-0K8WS",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "10:30",
@@ -348425,19 +348513,19 @@
         "condition": null,
         "type": "DA40CS",
         "tail": "HS-TVC",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
+        "actualType": "DA40CS",
+        "tkoff": "11:20",
+        "ldgTime": "12:15",
+        "airborne": "00:55",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "11:10",
+        "blockOn": "12:20",
+        "routeFrom": "VTPH",
+        "routeTo": "VTPH",
         "actualLeg": null,
-        "flightType": null,
+        "flightType": "Dual",
         "remark": null,
         "cancelReason": null,
         "cancelRemarks": null
@@ -363008,20 +363096,20 @@
     {
       "isPartTime": false,
       "name": "EKKAPHOP R.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "ITTIPOL P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "KITTICHAI C.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -363032,8 +363120,8 @@
     {
       "isPartTime": false,
       "name": "PARINYA B.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -363050,14 +363138,14 @@
     {
       "isPartTime": false,
       "name": "SOWAN C.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "THAWATANAN P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -363068,38 +363156,38 @@
     {
       "isPartTime": false,
       "name": "WUTTHICHAI L.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "ATHINAT H.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
       "name": "CHAWIN K.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
       "name": "JIRAT R.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
       "name": "KAMONVICH O.",
-      "type": "Flight Instructor",
-      "category": "Helicopter"
+      "category": "Helicopter",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "PORNSAK P.",
-      "type": "Flight Instructor",
-      "category": "Helicopter"
+      "category": "Helicopter",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -363116,38 +363204,38 @@
     {
       "isPartTime": false,
       "name": "ATIDTAN P.",
-      "type": "Simulator Instructor",
-      "category": "Helicopter"
+      "category": "Helicopter",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": true,
       "name": "PREECHA K.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "APIRATKUNPAK K.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "CHAMNONG S.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "TANAKRIT V.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "VASSAPON K.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -363158,8 +363246,8 @@
     {
       "isPartTime": false,
       "name": "PHUMIN T.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -363182,14 +363270,14 @@
     {
       "isPartTime": true,
       "name": "WATTANAPHON INTARASIRITORN",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "CHATRA P.",
-      "category": "Airplane",
-      "type": "Simulator Instructor"
+      "type": "Simulator Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -363200,8 +363288,8 @@
     {
       "isPartTime": true,
       "name": "THANIT PATIYASEVI",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -363212,14 +363300,14 @@
     {
       "isPartTime": true,
       "name": "KOONPHOL U.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "SANTI SUK.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     }
   ],
   "resources": [
@@ -372886,6 +372974,120 @@
       "ldg": 1,
       "inst": null,
       "tail": "HS-TVE",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-HC613|09/12/2026 14:29:28",
+      "bookingId": "BK-AP-129-RAVE-HC613",
+      "stamp": "2026-12-09 14:29:28",
+      "date": "2026-12-09",
+      "leg": "1",
+      "routeFrom": "VTPH",
+      "routeTo": "VTSB",
+      "blockOff": "07:00",
+      "tkoff": "07:10",
+      "ldgTime": "09:35",
+      "blockOn": "09:40",
+      "to": 3,
+      "ldg": 3,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-HC613|09/12/2026 14:31:22",
+      "bookingId": "BK-AP-129-RAVE-HC613",
+      "stamp": "2026-12-09 14:31:22",
+      "date": "2026-12-09",
+      "leg": "2",
+      "routeFrom": "VTSB",
+      "routeTo": "VTSE",
+      "blockOff": "11:20",
+      "tkoff": "11:30",
+      "ldgTime": "12:25",
+      "blockOn": "12:30",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-HC613|09/12/2026 14:33:31",
+      "bookingId": "BK-AP-129-RAVE-HC613",
+      "stamp": "2026-12-09 14:33:31",
+      "date": "2026-12-09",
+      "leg": "3",
+      "routeFrom": "VTSB",
+      "routeTo": "VTSE",
+      "blockOff": "12:35",
+      "tkoff": "12:40",
+      "ldgTime": "13:40",
+      "blockOn": "13:45",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-TUPP-3NKIQ|09/12/2026 14:32:31",
+      "bookingId": "BK-AP-129-TUPP-3NKIQ",
+      "stamp": "2026-12-09 14:32:31",
+      "date": "2026-12-09",
+      "leg": "1",
+      "routeFrom": "VTPH",
+      "routeTo": "VTSB",
+      "blockOff": "08:15",
+      "tkoff": "08:25",
+      "ldgTime": "10:25",
+      "blockOn": "10:30",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPW",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-TUPP-3NKIQ|09/12/2026 14:34:09",
+      "bookingId": "BK-AP-129-TUPP-3NKIQ",
+      "stamp": "2026-12-09 14:34:09",
+      "date": "2026-12-09",
+      "leg": "2",
+      "routeFrom": "VTSB",
+      "routeTo": "VTSE",
+      "blockOff": "11:25",
+      "tkoff": "11:35",
+      "ldgTime": "12:35",
+      "blockOn": "12:40",
+      "to": 2,
+      "ldg": 2,
+      "inst": null,
+      "tail": "HS-TPW",
+      "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-TUPP-3NKIQ|09/12/2026 14:35:49",
+      "bookingId": "BK-AP-129-TUPP-3NKIQ",
+      "stamp": "2026-12-09 14:35:49",
+      "date": "2026-12-09",
+      "leg": "3",
+      "routeFrom": "VTSE",
+      "routeTo": "VTPH",
+      "blockOff": "12:45",
+      "tkoff": "12:55",
+      "ldgTime": "14:10",
+      "blockOn": "14:15",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPW",
       "flightType": "SPIC",
       "remark": null
     }
