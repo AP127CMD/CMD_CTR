@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T06:34:14Z",
+  "fetched_at": "2026-12-14T07:14:33Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -353091,12 +353091,12 @@
         "date": "2026-12-14",
         "rowIdx": "BK-AP-129-RAVE-G07W4",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "08:00",
@@ -353112,34 +353112,92 @@
         "condition": "Solo / XC",
         "type": "DA40TDI",
         "tail": "HS-TPO",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
+        "actualType": "DA40TDI",
+        "tkoff": "12:45",
+        "ldgTime": "13:45",
+        "airborne": "04:15",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "08:30",
+        "blockOn": "13:50",
+        "routeFrom": "VTBK",
+        "routeTo": "VTPH",
+        "actualLeg": "4",
+        "flightType": "Solo",
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "legs": [
+          {
+            "leg": "1",
+            "routeFrom": "VTPH",
+            "routeTo": "VTSE",
+            "blockOff": "08:30",
+            "tkoff": "08:40",
+            "ldgTime": "09:40",
+            "blockOn": "09:45",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          },
+          {
+            "leg": "2",
+            "routeFrom": "VTSE",
+            "routeTo": "VTPH",
+            "blockOff": "09:50",
+            "tkoff": "09:55",
+            "ldgTime": "11:10",
+            "blockOn": "11:15",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          },
+          {
+            "leg": "3",
+            "routeFrom": "VTPH",
+            "routeTo": "VTBK",
+            "blockOff": "11:25",
+            "tkoff": "11:30",
+            "ldgTime": "12:30",
+            "blockOn": "12:35",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          },
+          {
+            "leg": "4",
+            "routeFrom": "VTBK",
+            "routeTo": "VTPH",
+            "blockOff": "12:40",
+            "tkoff": "12:45",
+            "ldgTime": "13:45",
+            "blockOn": "13:50",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPO",
+            "remark": null
+          }
+        ]
       },
       {
         "id": "BK-AP-129-SURA-QD7K2",
         "date": "2026-12-14",
         "rowIdx": "BK-AP-129-SURA-QD7K2",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "08:00",
@@ -353155,22 +353213,80 @@
         "condition": "Solo / XC",
         "type": "DA40TDI",
         "tail": "HS-TPV",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
+        "actualType": "DA40TDI",
+        "tkoff": "12:35",
+        "ldgTime": "13:26",
+        "airborne": "04:21",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "08:02",
+        "blockOn": "13:31",
+        "routeFrom": "VTBK",
+        "routeTo": "VTPH",
+        "actualLeg": "4",
+        "flightType": "Solo",
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "legs": [
+          {
+            "leg": "1",
+            "routeFrom": "VTPH",
+            "routeTo": "VTSE",
+            "blockOff": "08:02",
+            "tkoff": "08:10",
+            "ldgTime": "09:27",
+            "blockOn": "09:32",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPV",
+            "remark": null
+          },
+          {
+            "leg": "2",
+            "routeFrom": "VTSE",
+            "routeTo": "VTPH",
+            "blockOff": "09:34",
+            "tkoff": "09:38",
+            "ldgTime": "11:00",
+            "blockOn": "11:04",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPV",
+            "remark": null
+          },
+          {
+            "leg": "3",
+            "routeFrom": "VTPH",
+            "routeTo": "VTBK",
+            "blockOff": "11:29",
+            "tkoff": "11:34",
+            "ldgTime": "12:25",
+            "blockOn": "12:29",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPV",
+            "remark": null
+          },
+          {
+            "leg": "4",
+            "routeFrom": "VTBK",
+            "routeTo": "VTPH",
+            "blockOff": "12:31",
+            "tkoff": "12:35",
+            "ldgTime": "13:26",
+            "blockOn": "13:31",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TPV",
+            "remark": null
+          }
+        ]
       },
       {
         "id": "BK-AP-129-TUPP-JFALU",
@@ -368194,8 +368310,8 @@
     {
       "isPartTime": false,
       "name": "CHAROENCHAI U.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -368224,20 +368340,20 @@
     {
       "isPartTime": false,
       "name": "PARINYA B.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "PHAHOLYUTH P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "SANTI PO.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -368260,26 +368376,26 @@
     {
       "isPartTime": false,
       "name": "WUTTHICHAI L.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "ATHINAT H.",
-      "category": "Airplane",
-      "type": "Simulator Instructor"
+      "type": "Simulator Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "CHAWIN K.",
-      "category": "Airplane",
-      "type": "Simulator Instructor"
+      "type": "Simulator Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "JIRAT R.",
-      "category": "Airplane",
-      "type": "Simulator Instructor"
+      "type": "Simulator Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -368296,14 +368412,14 @@
     {
       "isPartTime": false,
       "name": "SORRAWUT P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "PORNTEP B.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -368326,8 +368442,8 @@
     {
       "isPartTime": true,
       "name": "CHAMNONG S.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -368350,14 +368466,14 @@
     {
       "isPartTime": false,
       "name": "PHUMIN T.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "NANTAWAT D.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -368380,8 +368496,8 @@
     {
       "isPartTime": true,
       "name": "CHATRA P.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": true,
@@ -368398,26 +368514,26 @@
     {
       "isPartTime": true,
       "name": "AMONTHEP KRUSATA",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "KOONPHOL U.",
+      "type": "Flight Instructor",
+      "category": "Airplane"
+    },
+    {
+      "isPartTime": true,
+      "name": "SANTI SUK.",
       "category": "Airplane",
       "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
-      "name": "SANTI SUK.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
-    },
-    {
-      "isPartTime": true,
       "name": "JIRI GEORGE MACAK",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     }
   ],
   "resources": [
@@ -378333,6 +378449,158 @@
       "inst": null,
       "tail": "HS-TPR",
       "flightType": "SPIC",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-G07W4|14/12/2026 14:02:57",
+      "bookingId": "BK-AP-129-RAVE-G07W4",
+      "stamp": "2026-12-14 14:02:57",
+      "date": "2026-12-14",
+      "leg": "1",
+      "routeFrom": "VTPH",
+      "routeTo": "VTSE",
+      "blockOff": "08:30",
+      "tkoff": "08:40",
+      "ldgTime": "09:40",
+      "blockOn": "09:45",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-G07W4|14/12/2026 14:05:03",
+      "bookingId": "BK-AP-129-RAVE-G07W4",
+      "stamp": "2026-12-14 14:05:03",
+      "date": "2026-12-14",
+      "leg": "2",
+      "routeFrom": "VTSE",
+      "routeTo": "VTPH",
+      "blockOff": "09:50",
+      "tkoff": "09:55",
+      "ldgTime": "11:10",
+      "blockOn": "11:15",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-G07W4|14/12/2026 14:07:40",
+      "bookingId": "BK-AP-129-RAVE-G07W4",
+      "stamp": "2026-12-14 14:07:40",
+      "date": "2026-12-14",
+      "leg": "3",
+      "routeFrom": "VTPH",
+      "routeTo": "VTBK",
+      "blockOff": "11:25",
+      "tkoff": "11:30",
+      "ldgTime": "12:30",
+      "blockOn": "12:35",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-RAVE-G07W4|14/12/2026 14:09:33",
+      "bookingId": "BK-AP-129-RAVE-G07W4",
+      "stamp": "2026-12-14 14:09:33",
+      "date": "2026-12-14",
+      "leg": "4",
+      "routeFrom": "VTBK",
+      "routeTo": "VTPH",
+      "blockOff": "12:40",
+      "tkoff": "12:45",
+      "ldgTime": "13:45",
+      "blockOn": "13:50",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPO",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-SURA-QD7K2|14/12/2026 14:02:05",
+      "bookingId": "BK-AP-129-SURA-QD7K2",
+      "stamp": "2026-12-14 14:02:05",
+      "date": "2026-12-14",
+      "leg": "1",
+      "routeFrom": "VTPH",
+      "routeTo": "VTSE",
+      "blockOff": "08:02",
+      "tkoff": "08:10",
+      "ldgTime": "09:27",
+      "blockOn": "09:32",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPV",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-SURA-QD7K2|14/12/2026 14:05:01",
+      "bookingId": "BK-AP-129-SURA-QD7K2",
+      "stamp": "2026-12-14 14:05:01",
+      "date": "2026-12-14",
+      "leg": "2",
+      "routeFrom": "VTSE",
+      "routeTo": "VTPH",
+      "blockOff": "09:34",
+      "tkoff": "09:38",
+      "ldgTime": "11:00",
+      "blockOn": "11:04",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPV",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-SURA-QD7K2|14/12/2026 14:08:34",
+      "bookingId": "BK-AP-129-SURA-QD7K2",
+      "stamp": "2026-12-14 14:08:34",
+      "date": "2026-12-14",
+      "leg": "3",
+      "routeFrom": "VTPH",
+      "routeTo": "VTBK",
+      "blockOff": "11:29",
+      "tkoff": "11:34",
+      "ldgTime": "12:25",
+      "blockOn": "12:29",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPV",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-SURA-QD7K2|14/12/2026 14:11:10",
+      "bookingId": "BK-AP-129-SURA-QD7K2",
+      "stamp": "2026-12-14 14:11:10",
+      "date": "2026-12-14",
+      "leg": "4",
+      "routeFrom": "VTBK",
+      "routeTo": "VTPH",
+      "blockOff": "12:31",
+      "tkoff": "12:35",
+      "ldgTime": "13:26",
+      "blockOn": "13:31",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TPV",
+      "flightType": "Solo",
       "remark": null
     },
     {
