@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T10:19:17Z",
+  "fetched_at": "2026-12-17T10:59:09Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -356594,12 +356594,12 @@
         "date": "2026-12-17",
         "rowIdx": "BK-AP-129-WANU-JJ6MC",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": false,
         "isStandby": false,
         "start": "08:00",
@@ -356615,22 +356615,66 @@
         "condition": "Solo / XC",
         "type": "DA40CS",
         "tail": "HS-TVA",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
+        "actualType": "DA40CS",
+        "tkoff": "12:10",
+        "ldgTime": "13:25",
+        "airborne": "04:15",
+        "ldg": 1,
+        "to": 1,
+        "inst": 0,
+        "blockOff": "08:00",
+        "blockOn": "13:30",
+        "routeFrom": "VTSE",
+        "routeTo": "VTPH",
+        "actualLeg": "3",
+        "flightType": "Solo",
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "legs": [
+          {
+            "leg": "1",
+            "routeFrom": "VTPH",
+            "routeTo": "VTSB",
+            "blockOff": "08:00",
+            "tkoff": "08:10",
+            "ldgTime": "10:25",
+            "blockOn": "10:30",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TVA",
+            "remark": null
+          },
+          {
+            "leg": "2",
+            "routeFrom": "VTSB",
+            "routeTo": "VTSE",
+            "blockOff": "11:00",
+            "tkoff": "11:10",
+            "ldgTime": "11:55",
+            "blockOn": "12:00",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TVA",
+            "remark": null
+          },
+          {
+            "leg": "3",
+            "routeFrom": "VTSE",
+            "routeTo": "VTPH",
+            "blockOff": "12:00",
+            "tkoff": "12:10",
+            "ldgTime": "13:25",
+            "blockOn": "13:30",
+            "to": 1,
+            "ldg": 1,
+            "inst": null,
+            "tail": "HS-TVA",
+            "remark": null
+          }
+        ]
       },
       {
         "id": "BK-AP-129-TORN-O9X79",
@@ -373500,14 +373544,14 @@
     {
       "isPartTime": false,
       "name": "CHAROENCHAI U.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "EKKAPHOP R.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -373518,44 +373562,44 @@
     {
       "isPartTime": false,
       "name": "KITTICHAI C.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "NAPATTORN S.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "PARINYA B.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "PHAHOLYUTH P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "SANTI PO.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
-    },
-    {
-      "isPartTime": false,
-      "name": "SOWAN C.",
       "category": "Airplane",
       "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
-      "name": "THAWATANAN P.",
+      "name": "SOWAN C.",
       "type": "Flight Instructor",
       "category": "Airplane"
+    },
+    {
+      "isPartTime": false,
+      "name": "THAWATANAN P.",
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -373584,8 +373628,8 @@
     {
       "isPartTime": false,
       "name": "JIRAT R.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
@@ -373602,14 +373646,14 @@
     {
       "isPartTime": false,
       "name": "SORRAWUT P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "PORNTEP B.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -373620,8 +373664,8 @@
     {
       "isPartTime": true,
       "name": "PREECHA K.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -373632,20 +373676,20 @@
     {
       "isPartTime": true,
       "name": "CHAMNONG S.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
-    },
-    {
-      "isPartTime": true,
-      "name": "TANAKRIT V.",
       "category": "Airplane",
       "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
-      "name": "VASSAPON K.",
+      "name": "TANAKRIT V.",
       "type": "Flight Instructor",
       "category": "Airplane"
+    },
+    {
+      "isPartTime": true,
+      "name": "VASSAPON K.",
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -373656,14 +373700,14 @@
     {
       "isPartTime": false,
       "name": "PHUMIN T.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "NANTAWAT D.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -373680,26 +373724,26 @@
     {
       "isPartTime": true,
       "name": "WATTANAPHON INTARASIRITORN",
-      "category": "Airplane",
-      "type": "Flight Instructor"
-    },
-    {
-      "isPartTime": true,
-      "name": "CHATRA P.",
-      "type": "Simulator Instructor",
+      "type": "Flight Instructor",
       "category": "Airplane"
     },
     {
       "isPartTime": true,
-      "name": "KRIANGKRAI NA NAN",
+      "name": "CHATRA P.",
       "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Simulator Instructor"
+    },
+    {
+      "isPartTime": true,
+      "name": "KRIANGKRAI NA NAN",
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "THANIT PATIYASEVI",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -373710,8 +373754,8 @@
     {
       "isPartTime": true,
       "name": "KOONPHOL U.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -384667,6 +384711,63 @@
       "ldg": 1,
       "inst": null,
       "tail": "HS-TPT",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-WANU-JJ6MC|17/12/2026 17:24:03",
+      "bookingId": "BK-AP-129-WANU-JJ6MC",
+      "stamp": "2026-12-17 17:24:03",
+      "date": "2026-12-17",
+      "leg": "1",
+      "routeFrom": "VTPH",
+      "routeTo": "VTSB",
+      "blockOff": "08:00",
+      "tkoff": "08:10",
+      "ldgTime": "10:25",
+      "blockOn": "10:30",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TVA",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-WANU-JJ6MC|17/12/2026 17:25:42",
+      "bookingId": "BK-AP-129-WANU-JJ6MC",
+      "stamp": "2026-12-17 17:25:42",
+      "date": "2026-12-17",
+      "leg": "2",
+      "routeFrom": "VTSB",
+      "routeTo": "VTSE",
+      "blockOff": "11:00",
+      "tkoff": "11:10",
+      "ldgTime": "11:55",
+      "blockOn": "12:00",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TVA",
+      "flightType": "Solo",
+      "remark": null
+    },
+    {
+      "id": "Student Records|key|BK-AP-129-WANU-JJ6MC|17/12/2026 17:26:55",
+      "bookingId": "BK-AP-129-WANU-JJ6MC",
+      "stamp": "2026-12-17 17:26:55",
+      "date": "2026-12-17",
+      "leg": "3",
+      "routeFrom": "VTSE",
+      "routeTo": "VTPH",
+      "blockOff": "12:00",
+      "tkoff": "12:10",
+      "ldgTime": "13:25",
+      "blockOn": "13:30",
+      "to": 1,
+      "ldg": 1,
+      "inst": null,
+      "tail": "HS-TVA",
       "flightType": "Solo",
       "remark": null
     },
