@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T08:08:50Z",
+  "fetched_at": "2026-12-26T08:48:19Z",
   "timezone": "Asia/Bangkok",
   "schedules": {
     "2026-04-20": [
@@ -371710,8 +371710,8 @@
         "isActual": true,
         "isSimulator": true,
         "isStandby": false,
-        "start": "14:00",
-        "end": "14:30",
+        "start": "13:00",
+        "end": "13:30",
         "duration": "00:30",
         "durationMin": 30,
         "planDur": null,
@@ -371745,16 +371745,16 @@
         "date": "2026-12-26",
         "rowIdx": "BK-AP-127-AWIR-8CQHR",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Completed",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
         "leg": "",
-        "isActual": false,
+        "isActual": true,
         "isSimulator": true,
         "isStandby": false,
-        "start": "14:30",
-        "end": "15:00",
+        "start": "13:30",
+        "end": "14:00",
         "duration": "00:30",
         "durationMin": 30,
         "planDur": null,
@@ -371766,19 +371766,19 @@
         "condition": "Sim DA42",
         "type": "DA42 (SIM)",
         "tail": "HS-TCP (SIM)",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
+        "actualType": "DA42 (SIM)",
+        "tkoff": "13:30",
+        "ldgTime": "14:00",
+        "airborne": "00:30",
+        "ldg": 1,
+        "to": 1,
+        "inst": 1,
+        "blockOff": "13:30",
+        "blockOn": "14:00",
+        "routeFrom": "VTBU",
+        "routeTo": "VTBU",
         "actualLeg": null,
-        "flightType": null,
+        "flightType": "Dual",
         "remark": null,
         "cancelReason": null,
         "cancelRemarks": null
@@ -371788,7 +371788,7 @@
         "date": "2026-12-26",
         "rowIdx": "BK-MY2PYK6M",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Canceled",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
@@ -371824,7 +371824,8 @@
         "flightType": null,
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "recovered": true
       }
     ],
     "2026-12-27": [
@@ -371893,7 +371894,7 @@
         "student": "TORN M.",
         "instructor": "THANIT PATIYASEVI",
         "batch": "AP-129",
-        "lesson": "CDIF(SIM) 57",
+        "lesson": "CDIF(SIM) 56",
         "condition": "Sim DA40",
         "type": "DA40 (SIM)",
         "tail": "HS-TPO (SIM)",
@@ -372019,7 +372020,7 @@
         "durationMin": 120,
         "planDur": null,
         "planDurMin": null,
-        "student": "TORN M.",
+        "student": "NATTHAWARA L.",
         "instructor": "THANIT PATIYASEVI",
         "batch": "AP-129",
         "lesson": "CDIF(SIM) 56",
@@ -372314,8 +372315,8 @@
         "isActual": false,
         "isSimulator": false,
         "isStandby": false,
-        "start": "10:00",
-        "end": "11:40",
+        "start": "08:30",
+        "end": "10:10",
         "duration": "01:40",
         "durationMin": 100,
         "planDur": null,
@@ -372325,49 +372326,6 @@
         "batch": "AP-127",
         "lesson": "SCPLME",
         "condition": "XC / ME",
-        "type": "DA42TDI",
-        "tail": "HS-TPQ",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
-        "remark": null,
-        "cancelReason": null,
-        "cancelRemarks": null
-      },
-      {
-        "id": "BK-AP-127-TAKO-JU9RY",
-        "date": "2026-12-27",
-        "rowIdx": "BK-AP-127-TAKO-JU9RY",
-        "realRowIdx": null,
-        "status": "Pending",
-        "statusOverride": null,
-        "bookingKind": null,
-        "bookingType": "flight",
-        "leg": "",
-        "isActual": false,
-        "isSimulator": false,
-        "isStandby": false,
-        "start": "07:00",
-        "end": "09:00",
-        "duration": "02:00",
-        "durationMin": 120,
-        "planDur": null,
-        "planDurMin": null,
-        "student": "TAKORN C.",
-        "instructor": "ITTIPOL P.",
-        "batch": "AP-127",
-        "lesson": "SIRME",
-        "condition": "XC / IR / ME",
         "type": "DA42TDI",
         "tail": "HS-TPQ",
         "actualType": null,
@@ -372560,11 +372518,98 @@
         "cancelRemarks": null
       },
       {
+        "id": "BK-AP-127-NUTT-AEHLZ",
+        "date": "2026-12-27",
+        "rowIdx": "BK-AP-127-NUTT-AEHLZ",
+        "realRowIdx": null,
+        "status": "Pending",
+        "statusOverride": null,
+        "bookingKind": null,
+        "bookingType": "flight",
+        "leg": "",
+        "isActual": false,
+        "isSimulator": false,
+        "isStandby": false,
+        "start": "10:40",
+        "end": "12:20",
+        "duration": "01:40",
+        "durationMin": 100,
+        "planDur": null,
+        "planDurMin": null,
+        "student": "NUTTAPHAT K.",
+        "instructor": "ITTIPOL P.",
+        "batch": "AP-127",
+        "lesson": "SCPLME",
+        "condition": "XC / ME",
+        "type": "DA42NG",
+        "tail": "HS-TVF",
+        "actualType": null,
+        "tkoff": null,
+        "ldgTime": null,
+        "airborne": null,
+        "ldg": null,
+        "to": null,
+        "inst": null,
+        "blockOff": null,
+        "blockOn": null,
+        "routeFrom": null,
+        "routeTo": null,
+        "actualLeg": null,
+        "flightType": null,
+        "remark": null,
+        "cancelReason": null,
+        "cancelRemarks": null
+      },
+      {
+        "id": "BK-AP-127-TAKO-JU9RY",
+        "date": "2026-12-27",
+        "rowIdx": "BK-AP-127-TAKO-JU9RY",
+        "realRowIdx": null,
+        "status": "Canceled",
+        "statusOverride": null,
+        "bookingKind": null,
+        "bookingType": "flight",
+        "leg": "",
+        "isActual": false,
+        "isSimulator": false,
+        "isStandby": false,
+        "start": "07:00",
+        "end": "09:00",
+        "duration": "02:00",
+        "durationMin": 120,
+        "planDur": null,
+        "planDurMin": null,
+        "student": "TAKORN C.",
+        "instructor": "ITTIPOL P.",
+        "batch": "AP-127",
+        "lesson": "SIRME",
+        "condition": "XC / IR / ME",
+        "type": "DA42TDI",
+        "tail": "HS-TPQ",
+        "actualType": null,
+        "tkoff": null,
+        "ldgTime": null,
+        "airborne": null,
+        "ldg": null,
+        "to": null,
+        "inst": null,
+        "blockOff": null,
+        "blockOn": null,
+        "routeFrom": null,
+        "routeTo": null,
+        "actualLeg": null,
+        "flightType": null,
+        "remark": null,
+        "cancelReason": null,
+        "cancelRemarks": null,
+        "recovered": true
+      },
+      {
         "id": "BK-MY42W4D5",
         "date": "2026-12-27",
         "rowIdx": "BK-MY42W4D5",
         "realRowIdx": null,
-        "status": "Pending",
+        "status": "Canceled",
         "statusOverride": null,
         "bookingKind": null,
         "bookingType": "flight",
@@ -372600,50 +372645,8 @@
         "flightType": null,
         "remark": null,
         "cancelReason": null,
-        "cancelRemarks": null
-      },
-      {
-        "id": "BK-AP-127-NUTT-AEHLZ",
-        "date": "2026-12-27",
-        "rowIdx": "BK-AP-127-NUTT-AEHLZ",
-        "realRowIdx": null,
-        "status": "Pending",
-        "statusOverride": null,
-        "bookingKind": null,
-        "bookingType": "flight",
-        "leg": "",
-        "isActual": false,
-        "isSimulator": false,
-        "isStandby": false,
-        "start": "12:00",
-        "end": "13:40",
-        "duration": "01:40",
-        "durationMin": 100,
-        "planDur": null,
-        "planDurMin": null,
-        "student": "NUTTAPHAT K.",
-        "instructor": "ITTIPOL P.",
-        "batch": "AP-127",
-        "lesson": "SCPLME",
-        "condition": "XC / ME",
-        "type": "DA42NG",
-        "tail": "HS-TVF",
-        "actualType": null,
-        "tkoff": null,
-        "ldgTime": null,
-        "airborne": null,
-        "ldg": null,
-        "to": null,
-        "inst": null,
-        "blockOff": null,
-        "blockOn": null,
-        "routeFrom": null,
-        "routeTo": null,
-        "actualLeg": null,
-        "flightType": null,
-        "remark": null,
-        "cancelReason": null,
-        "cancelRemarks": null
+        "cancelRemarks": null,
+        "recovered": true
       }
     ],
     "2026-12-28": [
@@ -387105,8 +387108,8 @@
     {
       "isPartTime": false,
       "name": "CHAROENCHAI U.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -387117,14 +387120,14 @@
     {
       "isPartTime": false,
       "name": "ITTIPOL P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "KITTICHAI C.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -387141,14 +387144,14 @@
     {
       "isPartTime": false,
       "name": "PHAHOLYUTH P.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
       "name": "SANTI PO.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -387171,8 +387174,8 @@
     {
       "isPartTime": false,
       "name": "WUTTHICHAI L.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
@@ -387183,8 +387186,8 @@
     {
       "isPartTime": false,
       "name": "CHAWIN K.",
-      "type": "Simulator Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Simulator Instructor"
     },
     {
       "isPartTime": false,
@@ -387201,20 +387204,20 @@
     {
       "isPartTime": false,
       "name": "PORNSAK P.",
-      "category": "Helicopter",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Helicopter"
     },
     {
       "isPartTime": false,
       "name": "SORRAWUT P.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": false,
       "name": "PORNTEP B.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -387231,14 +387234,14 @@
     {
       "isPartTime": true,
       "name": "APIRATKUNPAK K.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
       "name": "CHAMNONG S.",
-      "type": "Flight Instructor",
-      "category": "Airplane"
+      "category": "Airplane",
+      "type": "Flight Instructor"
     },
     {
       "isPartTime": true,
@@ -387249,8 +387252,8 @@
     {
       "isPartTime": true,
       "name": "VASSAPON K.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": false,
@@ -387267,26 +387270,26 @@
     {
       "isPartTime": false,
       "name": "NANTAWAT D.",
+      "category": "Airplane",
+      "type": "Flight Instructor"
+    },
+    {
+      "isPartTime": true,
+      "name": "THANAPAT PIMVERN",
       "type": "Flight Instructor",
       "category": "Airplane"
     },
     {
       "isPartTime": true,
-      "name": "THANAPAT PIMVERN",
-      "category": "Airplane",
-      "type": "Flight Instructor"
-    },
-    {
-      "isPartTime": true,
       "name": "WACHIRAWIT WORAWETMONGKON",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
       "name": "WATTANAPHON INTARASIRITORN",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
@@ -387309,8 +387312,8 @@
     {
       "isPartTime": true,
       "name": "KOONPHOL U.",
-      "category": "Airplane",
-      "type": "Flight Instructor"
+      "type": "Flight Instructor",
+      "category": "Airplane"
     },
     {
       "isPartTime": true,
